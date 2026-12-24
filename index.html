@@ -1,14 +1,52 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Watt & Token</title>
-<style>body{background:#0E1116;color:#F4F1EA;font-family:Inter,system-ui,sans-serif;max-width:680px;margin:60px auto;padding:0 20px;line-height:1.6}h1{font-size:2.4em;margin-bottom:.2em}.amp{color:#F5A524}a{color:#2EC4B6}small{color:#8B93A1}</style></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Watt & Token Pipeline</title>
+<meta name="description" content="Watt & Token Pipeline is a private publishing tool that uploads and manages videos on the Watt & Token YouTube channel.">
+<style>
+body{background:#ffffff;color:#1A1F27;font-family:Inter,system-ui,-apple-system,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.6}
+h1{font-size:2.2em;margin-bottom:.1em}h2{margin-top:1.6em}.amp{color:#C77D00}a{color:#0B7A70}code{background:#f2f2f2;padding:1px 4px;border-radius:3px}
+footer{margin-top:3em;color:#666;font-size:.9em}
+</style>
+</head>
 <body>
-<h1>Watt <span class="amp">&amp;</span> Token</h1>
-<p>What AI can do, and what it really costs.</p>
-<p>Watt &amp; Token is a YouTube channel covering model and tool comparisons, AI concepts explained, how-tos, and the economics and infrastructure behind AI.</p>
-<p><a href="https://www.youtube.com/@wattandtoken">Watch on YouTube</a></p>
-<h2>Watt &amp; Token Pipeline</h2>
-<p>Watt &amp; Token Pipeline is a private publishing tool used only by the channel's owner to upload videos, thumbnails and captions to the Watt &amp; Token YouTube channel and to read that channel's video statistics. It is not offered to the public.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<p><small>Contact: via the <a href="https://www.youtube.com/@wattandtoken/about">Watt &amp; Token YouTube channel</a>.</small></p>
-</body></html>
+<header>
+<h1>Watt &amp; Token Pipeline</h1>
+<p>A private publishing tool for the <a href="https://www.youtube.com/@wattandtoken">Watt &amp; Token</a> YouTube channel.</p>
+</header>
+
+<main>
+<h2>What this app does</h2>
+<p>Watt &amp; Token Pipeline is the software the Watt &amp; Token channel uses to publish its own videos. When a new explainer video is finished, the app:</p>
+<ul>
+<li>uploads the video file to the Watt &amp; Token YouTube channel, as <strong>private</strong> by default;</li>
+<li>sets the video's title, description, tags and custom thumbnail;</li>
+<li>uploads the video's caption file;</li>
+<li>reads the channel's own video list and view statistics, so the channel owner can review how each video performs.</li>
+</ul>
+<p>The channel owner reviews every upload in YouTube Studio before it is made public.</p>
+
+<h2>Who uses it</h2>
+<p>The app has exactly one user: the owner of the Watt &amp; Token channel, signing in with the channel's own Google account. It is not offered to the public, and nobody else can sign in to it or use it.</p>
+
+<h2>Google data the app uses</h2>
+<p>The app uses YouTube API Services and asks for these permissions on the channel owner's own account only:</p>
+<ul>
+<li><code>youtube.upload</code>: upload videos and thumbnails to the channel;</li>
+<li><code>youtube.readonly</code>: read the channel's own videos and statistics;</li>
+<li><code>youtube.force-ssl</code>: manage the channel's own video captions and video details.</li>
+</ul>
+<p>It does not read Gmail, Drive, contacts or any other Google data, and it never accesses other people's accounts. Full details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>About the channel</h2>
+<p>Watt &amp; Token is a YouTube channel about what AI can do and what it really costs: model and tool comparisons, AI concepts explained, how-tos, and the economics and infrastructure behind AI.</p>
+</main>
+
+<footer>
+<p><a href="privacy.html">Privacy policy</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+<p>Contact: via the <a href="https://www.youtube.com/@wattandtoken/about">Watt &amp; Token YouTube channel</a>.</p>
+</footer>
+</body>
+</html>

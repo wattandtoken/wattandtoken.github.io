@@ -1,30 +1,74 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy policy - Watt & Token Pipeline</title>
-<style>body{background:#0E1116;color:#F4F1EA;font-family:Inter,system-ui,sans-serif;max-width:680px;margin:60px auto;padding:0 20px;line-height:1.6}a{color:#2EC4B6}small{color:#8B93A1}</style></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy - Watt & Token Pipeline</title>
+<style>
+body{background:#ffffff;color:#1A1F27;font-family:Inter,system-ui,-apple-system,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.6}
+a{color:#0B7A70}code{background:#f2f2f2;padding:1px 4px;border-radius:3px}small{color:#666}
+</style>
+</head>
 <body>
-<h1>Privacy policy</h1>
-<p><small>Watt &amp; Token Pipeline. Last updated 13 December 2026.</small></p>
+<h1>Privacy Policy for Watt &amp; Token Pipeline</h1>
+<p><small>Effective date: 24 December 2026. Last updated: 24 December 2026.</small></p>
 
-<h2>What this app is</h2>
-<p>Watt &amp; Token Pipeline is a private automation tool operated by the owner of the Watt &amp; Token YouTube channel. Its only user is the channel owner, who signs in with their own Google account to publish to their own channel.</p>
+<p>This privacy policy explains what information the Watt &amp; Token Pipeline application ("the app") collects, how it is used, stored, shared and deleted, and how to revoke access. The app's home page is <a href="https://wattandtoken.github.io/">https://wattandtoken.github.io/</a>.</p>
 
-<h2>YouTube API Services</h2>
-<p>This app uses YouTube API Services. By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>1. Who operates the app and who uses it</h2>
+<p>The app is operated by the owner of the Watt &amp; Token YouTube channel. It is a private tool with a single user: the channel owner, who signs in with the channel's own Google account to publish videos to that channel. The app is not offered to the public and does not collect information from any other person.</p>
 
-<h2>Data the app accesses</h2>
+<h2>2. YouTube API Services</h2>
+<p>The app uses YouTube API Services. By using the app, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's collection and use of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>3. Information the app accesses and collects</h2>
+<p>When the channel owner signs in with Google, the app requests these OAuth scopes:</p>
 <ul>
-<li>Permission to upload videos, thumbnails and captions to the signed-in user's YouTube channel.</li>
-<li>Read access to that channel's videos and basic statistics, used to confirm uploads and track performance.</li>
+<li><code>https://www.googleapis.com/auth/youtube.upload</code> to upload videos and thumbnails to the signed-in channel;</li>
+<li><code>https://www.googleapis.com/auth/youtube.readonly</code> to read the signed-in channel's videos, playlists and public statistics (views, likes, comment counts);</li>
+<li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> to add and update captions and to edit titles, descriptions and tags of the channel's own videos.</li>
 </ul>
-<p>The app does not access any other Google account data, and does not access data about other users or viewers beyond public channel statistics.</p>
+<p>Through these scopes the app handles:</p>
+<ul>
+<li>an OAuth access token and refresh token for the channel's Google account;</li>
+<li>the channel ID and the IDs, titles, descriptions, tags, publication status and statistics of the channel's own videos;</li>
+<li>the video, thumbnail and caption files the channel owner publishes.</li>
+</ul>
+<p>The app does not access Gmail, Google Drive, contacts, location, payment data or any other Google account data. It does not collect personal information about viewers, commenters or any other users.</p>
 
-<h2>How data is used and stored</h2>
-<p>Data is used only to publish and monitor the channel owner's own videos. The sign-in token is stored encrypted in the owner's private infrastructure. Video statistics may be kept in the owner's private records. No data is sold, shared with third parties, or used for advertising.</p>
+<h2>4. How the information is used</h2>
+<p>The information is used only to:</p>
+<ul>
+<li>upload the channel owner's videos, thumbnails and captions to the channel;</li>
+<li>set and update the details of the channel's own videos;</li>
+<li>report the performance of the channel's own videos to the channel owner.</li>
+</ul>
+<p>The information is not used for advertising, profiling, selling, or training machine-learning models.</p>
 
-<h2>Revoking access</h2>
-<p>Access can be revoked at any time from <a href="https://myaccount.google.com/permissions">Google Account &gt; Third-party apps &amp; services</a>. On request, stored data is deleted within 7 days.</p>
+<h2>5. Google API Services User Data Policy</h2>
+<p>Watt &amp; Token Pipeline's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
-<h2>Contact</h2>
-<p>Contact the channel owner via the <a href="https://www.youtube.com/@wattandtoken/about">Watt &amp; Token YouTube channel</a>.</p>
-</body></html>
+<h2>6. Storage and security</h2>
+<p>The OAuth refresh token is stored encrypted as a secret in the channel owner's private GitHub repository and private cloud server, and is used only by the app's automated jobs. Video statistics may be kept in the channel owner's private records. Access is limited to the channel owner, and all connections to Google use HTTPS.</p>
+
+<h2>7. Sharing</h2>
+<p>The app does not sell, rent or share Google user data with any third party. Data is transferred only to Google (YouTube) to perform the actions described above.</p>
+
+<h2>8. Retention and deletion</h2>
+<p>Tokens are kept only while the channel owner uses the app. Video statistics are kept for up to 24 months for performance review, then deleted. On request, or when access is revoked, the stored tokens and records are deleted within 7 days.</p>
+
+<h2>9. Revoking access</h2>
+<p>Access can be revoked at any time from <a href="https://myaccount.google.com/permissions">Google Account &gt; Security &gt; Third-party apps &amp; services</a>. Revoking access immediately stops the app from reaching the channel.</p>
+
+<h2>10. Children</h2>
+<p>The app is not directed to children and does not knowingly collect information from anyone under 16.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>Any change to this policy is posted on this page with a new "Last updated" date.</p>
+
+<h2>12. Contact</h2>
+<p>Questions about this policy can be sent to the channel owner via the <a href="https://www.youtube.com/@wattandtoken/about">Watt &amp; Token YouTube channel</a>.</p>
+
+<p><a href="index.html">Back to Watt &amp; Token Pipeline home</a></p>
+</body>
+</html>
